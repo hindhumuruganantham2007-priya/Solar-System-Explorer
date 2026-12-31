@@ -2,8 +2,10 @@
 Web Development Project, B.Sc. Computer Science, Semester III
 
 ## Live Demo
-- Netlify: add your deployed Netlify link
-- Vercel: add your deployed Vercel link
+- Netlify: https://solar-system-explorer-eugk.netlify.app/
+
+- Vercel: 
+https://solar-system-explorer-jade.vercel.app/
 
 ## Team
 | Name | Contribution |
